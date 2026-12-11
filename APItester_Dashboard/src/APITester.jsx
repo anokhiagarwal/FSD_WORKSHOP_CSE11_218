@@ -86,7 +86,7 @@ function APITester() {
             <option value="DELETE">DELETE</option>
           </select>
 
-          {/* URL Input */}
+          {/* Input */}
           <input
             type="text"
             placeholder="Enter API URL"
